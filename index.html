@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Washoku - Gastronomía Tradicional Japonesa | UNAD</title>
+    <meta name="description" content="Portal interactivo y accesible sobre la gastronomía tradicional japonesa Washoku, declarada Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO.">
+    
+    <!-- Hoja de estilos unificada CSS3 -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Fuentes Google Fonts para Estética Japonesa y Alta Legibilidad -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Script modular externo en JavaScript puro (Vanilla JS) -->
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <!-- Región viva accesible para anuncios a lectores de pantalla (WCAG 2.1 AAA) -->
+    <div id="accessible-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Enlace accesible de salto al contenido principal por teclado -->
+    <a href="#main-content" class="skip-link lang-el" data-es="Saltar al contenido principal" data-en="Skip to main content">Saltar al contenido principal</a>
+
+    <!-- Banner Superior de Salutación Dinámica Contextual (JavaScript Date API) -->
+    <aside class="greeting-bar" aria-label="Saludo contextual según la hora local">
+        <div class="container greeting-content">
+            <span id="dynamic-greeting-text" class="greeting-text">Konnichiwa — Cargando saludo tradicional...</span>
+            <span id="dynamic-greeting-time" class="greeting-time">Hora local</span>
+        </div>
+    </aside>
+
+    <!-- Encabezado Principal con Logotipo y Menú Desplegable -->
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            
+            <!-- Logotipo oficial -->
+            <div class="logo">
+                <a href="index.html" aria-label="Washoku - Volver al Inicio">
+                    <img src="images/logo.png" alt="Logotipo oficial de Washoku" class="logo-img">
+                    <span class="logo-text">WASHOKU</span>
+                </a>
+            </div>
+
+            <!-- Navegación Principal con Menú Desplegable -->
+            <nav class="main-navigation" role="navigation" aria-label="Menú Principal" data-aria-es="Menú Principal" data-aria-en="Main Menu">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active" aria-current="page">Inicio</a></li>
+                    
+                    <!-- Menú Desplegable Interactivo -->
+                    <li class="dropdown">
+                        <button type="button" class="nav-link dropdown-btn lang-el" aria-expanded="false" aria-haspopup="true" data-es="Explorar Washoku ▾" data-en="Explore Washoku ▾">
+                            Explorar Washoku ▾
+                        </button>
+                        <ul class="dropdown-menu" aria-hidden="true">
+                            <li><a href="filosofia.html" class="dropdown-link lang-el" data-es="Filosofía y Estética Zen" data-en="Philosophy & Zen Aesthetics">Filosofía y Estética Zen</a></li>
+                            <li><a href="menu.html" class="dropdown-link lang-el" data-es="Menú Ichiju-Sansai" data-en="Ichiju-Sansai Menu">Menú Ichiju-Sansai</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="filosofia.html" class="nav-link lang-el" data-es="Filosofía" data-en="Philosophy">Filosofía</a></li>
+                    <li><a href="menu.html" class="nav-link lang-el" data-es="Menú" data-en="Menu">Menú</a></li>
+                    <li><a href="#contacto" class="nav-link lang-el" data-es="Contacto" data-en="Contact">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Selector de Idioma con Persistencia en localStorage -->
+            <div class="lang-selector" role="region" aria-label="Selector de idioma" data-aria-es="Selector de idioma" data-aria-en="Language selector">
+                <button class="lang-btn active" id="btn-es" aria-pressed="true">ES</button>
+                <span class="lang-divider" aria-hidden="true">|</span>
+                <button class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main id="main-content" role="main" tabindex="-1">
+        
+        <!-- Sección Hero con Maquetación Asimétrica Fukinsei y Carrusel Integrado -->
+        <section class="hero-section" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                
+                <div class="hero-content">
+                    <span class="hero-subtitle lang-el" data-es="Patrimonio Cultural Inmaterial UNESCO" data-en="UNESCO Intangible Cultural Heritage">Patrimonio Cultural Inmaterial UNESCO</span>
+                    <h1 id="hero-title" class="lang-el" data-es="La Armonía del Sabor Tradicional Japonés" data-en="The Harmony of Traditional Japanese Flavor">La Armonía del Sabor Tradicional Japonés</h1>
+                    <p class="hero-lead lang-el" data-es="El Washoku expresa el respeto reverente hacia la naturaleza mediante ingredientes estacionales frescos (Shun), un balance nutricional perfecto (Ichiju-sansai) y una profunda estética de contemplación." data-en="Washoku expresses reverent respect for nature through fresh seasonal ingredients (Shun), perfect nutritional balance (Ichiju-sansai), and a profound contemplation aesthetic.">
+                        El Washoku expresa el respeto reverente hacia la naturaleza mediante ingredientes estacionales frescos (Shun), un balance nutricional perfecto (Ichiju-sansai) y una profunda estética de contemplación.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="filosofia.html" class="btn btn-primary lang-el" data-es="Descubrir Filosofía Zen" data-en="Discover Zen Philosophy">Descubrir Filosofía Zen</a>
+                        <a href="menu.html" class="btn btn-secondary lang-el" data-es="Ver Menú Ichiju-Sansai" data-en="View Ichiju-Sansai Menu">Ver Menú Ichiju-Sansai</a>
+                    </div>
+                </div>
+
+                <!-- Marco Principal del Carrusel / Slider Automatizado (WCAG 2.2.2) -->
+                <div class="slider-wrapper" id="washoku-slider" aria-roledescription="carousel" aria-label="Carrusel de platillos tradicionales">
+                    
+                    <!-- Botón Flotante Lateral Anterior -->
+                    <button type="button" class="slider-arrow slider-arrow-prev slider-btn-prev" aria-label="Diapositiva anterior">&#10094;</button>
+
+                    <!-- Pista de Diapositivas -->
+                    <div class="slider-track" aria-live="polite">
+                        
+                        <!-- Slide 1: Sushi y Sashimi -->
+                        <div class="slide active" role="group" aria-roledescription="slide" aria-label="1 de 3: El Arte del Sushi y Sashimi">
+                            <div class="slide-content">
+                                <span class="slide-tag lang-el" data-es="Corte y Maestría" data-en="Craft & Precision">Corte y Maestría</span>
+                                <h2 class="slide-title lang-el" data-es="Sushi y Sashimi Tradicional" data-en="Traditional Sushi & Sashimi">Sushi y Sashimi Tradicional</h2>
+                                <p class="slide-desc lang-el" data-es="Selección rigurosa de pescado fresco del día tratado con cortes milimétricos para preservar textura y sabor natural sin cocción agresiva." data-en="Rigorous selection of daily fresh fish handled with precise cuts to preserve texture and raw flavor without aggressive cooking.">
+                                    Selección rigurosa de pescado fresco del día tratado con cortes milimétricos para preservar textura y sabor natural sin cocción agresiva.
+                                </p>
+                            </div>
+                            <div class="slide-visual">
+                                <div class="slide-visual-box">
+                                    <img src="images/hero-sushi.jpg" alt="Plato de sushi tradicional con atún, salmón y cortes frescos" class="slide-img">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2: Ichiju-Sansai -->
+                        <div class="slide" role="group" aria-roledescription="slide" aria-label="2 de 3: Filosofía Ichiju-Sansai">
+                            <div class="slide-content">
+                                <span class="slide-tag lang-el" data-es="Estructura Culinaria" data-en="Culinary Structure">Estructura Culinaria</span>
+                                <h2 class="slide-title lang-el" data-es="El Principio Ichiju-Sansai" data-en="The Ichiju-Sansai Principle">El Principio Ichiju-Sansai</h2>
+                                <p class="slide-desc lang-el" data-es="Una sopa reconfortante (shiru) y tres platos acompañantes (sansai) que proporcionan el balance ideal de nutrientes, fibra y fermentos benéficos." data-en="One comforting soup (shiru) and three side dishes (sansai) providing the ideal balance of nutrients, fiber, and beneficial ferments.">
+                                    Una sopa reconfortante (shiru) y tres platos acompañantes (sansai) que proporcionan el balance ideal de nutrientes, fibra y fermentos benéficos.
+                                </p>
+                            </div>
+                            <div class="slide-visual">
+                                <div class="slide-zen-badge">
+                                    <span class="zen-kanji">一汁三菜</span>
+                                    <span class="zen-romaji">Ichiju-Sansai</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3: Shun (Estaciones) -->
+                        <div class="slide" role="group" aria-roledescription="slide" aria-label="3 de 3: Estaciones y Shun">
+                            <div class="slide-content">
+                                <span class="slide-tag lang-el" data-es="Respeto Natural" data-en="Natural Respect">Respeto Natural</span>
+                                <h2 class="slide-title lang-el" data-es="Shun: La Estacionalidad Culinaria" data-en="Shun: Culinary Seasonality">Shun: La Estacionalidad Culinaria</h2>
+                                <p class="slide-desc lang-el" data-es="Cada estación evoca sabores únicos: brotes en primavera, frescura en verano, setas en otoño y caldos reconfortantes en invierno." data-en="Each season evokes unique flavors: shoots in spring, freshness in summer, mushrooms in autumn, and comforting broths in winter.">
+                                    Cada estación evoca sabores únicos: brotes en primavera, frescura en verano, setas en otoño y caldos reconfortantes en invierno.
+                                </p>
+                            </div>
+                            <div class="slide-visual">
+                                <div class="slide-zen-badge badge-alt">
+                                    <span class="zen-kanji">旬</span>
+                                    <span class="zen-romaji">Shun (Estaciones)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Botón Flotante Lateral Siguiente -->
+                    <button type="button" class="slider-arrow slider-arrow-next slider-btn-next" aria-label="Diapositiva siguiente">&#10095;</button>
+
+                    <!-- Barra de Controles Inferior Visibles -->
+                    <div class="slider-controls">
+                        <button type="button" class="slider-control-btn slider-btn-prev" id="slider-prev" aria-label="Ir a diapositiva anterior">
+                            <span class="btn-arrow" aria-hidden="true">&#9668;</span>
+                            <span class="btn-label lang-el" data-es="Anterior" data-en="Previous">Anterior</span>
+                        </button>
+                        
+                        <div class="slider-dots" aria-label="Selector de diapositivas">
+                            <button type="button" class="dot active" aria-label="Diapositiva 1 de 3" data-index="0"></button>
+                            <button type="button" class="dot" aria-label="Diapositiva 2 de 3" data-index="1"></button>
+                            <button type="button" class="dot" aria-label="Diapositiva 3 de 3" data-index="2"></button>
+                        </div>
+
+                        <button type="button" class="slider-control-btn slider-btn-next" id="slider-next" aria-label="Ir a diapositiva siguiente">
+                            <span class="btn-label lang-el" data-es="Siguiente" data-en="Next">Siguiente</span>
+                            <span class="btn-arrow" aria-hidden="true">&#9658;</span>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sección de Visión General / Módulos del Sitio -->
+        <section class="section-overview" aria-labelledby="overview-title">
+            <div class="container">
+                <h2 id="overview-title" class="section-title text-center lang-el" data-es="Pilares de la Cultura Culinaria" data-en="Pillars of Culinary Culture">Pilares de la Cultura Culinaria</h2>
+                <p class="section-desc text-center lang-el" data-es="Explora las dos vertientes esenciales que articulan la experiencia culinaria japonesa." data-en="Explore the two essential dimensions shaping the Japanese culinary experience.">
+                    Explora las dos vertientes esenciales que articulan la experiencia culinaria japonesa.
+                </p>
+
+                <div class="grid-two-cols">
+                    
+                    <article class="card">
+                        <span class="card-tag lang-el" data-es="Estética y Concepto" data-en="Aesthetics & Concept">Estética y Concepto</span>
+                        <h3 class="card-title lang-el" data-es="Filosofía Zen y Ciclos Estacionales" data-en="Zen Philosophy & Seasonal Cycles">Filosofía Zen y Ciclos Estacionales</h3>
+                        <p class="lang-el" data-es="Comprende la asimetría orgánica (Fukinsei), el espacio de transición consciente (Ma) y la pureza despojada de artificios (Kanso) presentes en cada preparación." data-en="Understand organic asymmetry (Fukinsei), conscious transitional space (Ma), and unadorned simplicity (Kanso) embedded in every dish.">
+                            Comprende la asimetría orgánica (Fukinsei), el espacio de transición consciente (Ma) y la pureza despojada de artificios (Kanso) presentes en cada preparación.
+                        </p>
+                        <a href="filosofia.html" class="btn-link lang-el" data-es="Explorar principios filosóficos →" data-en="Explore philosophical principles →">Explorar principios filosóficos →</a>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-tag lang-el" data-es="Estructura Nutricional" data-en="Nutritional Structure">Estructura Nutricional</span>
+                        <h3 class="card-title lang-el" data-es="Menú Tradicional Ichiju-Sansai" data-en="Traditional Ichiju-Sansai Menu">Menú Tradicional Ichiju-Sansai</h3>
+                        <p class="lang-el" data-es="Conoce la regla de oro: una sopa reconfortante y tres platos complementarios que balancean proteínas, vitaminas y fermentos benéficos para la salud." data-en="Discover the golden rule: one comforting soup and three complementary dishes balancing proteins, vitamins, and health-promoting ferments.">
+                            Conoce la regla de oro: una sopa reconfortante y tres platos complementarios que balancean proteínas, vitaminas y fermentos benéficos para la salud.
+                        </p>
+                        <a href="menu.html" class="btn-link lang-el" data-es="Ver selección de platillos →" data-en="View dish selection →">Ver selección de platillos →</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto con Formulario Accesible -->
+        <section id="contacto" class="section-contacto" aria-labelledby="contacto-title">
+            <div class="container max-width-small">
+                <h2 id="contacto-title" class="section-title text-center lang-el" data-es="Conéctate con la Tradición" data-en="Connect with Tradition">Conéctate con la Tradición</h2>
+                <p class="section-desc text-center lang-el" data-es="¿Deseas profundizar en las técnicas culinarias o tienes consultas sobre el proyecto Washoku? Déjanos un mensaje." data-en="Interested in culinary techniques or have inquiries regarding the Washoku project? Leave us a message.">
+                    ¿Deseas profundizar en las técnicas culinarias o tienes consultas sobre el proyecto Washoku? Déjanos un mensaje.
+                </p>
+
+                <form class="contacto-form" action="#" method="POST" novalidate>
+                    
+                    <div class="form-group">
+                        <label for="nombre" class="form-label lang-el" data-es="Nombre Completo" data-en="Full Name">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" class="form-control" required aria-required="true" autocomplete="name">
+                        <span class="error-msg" id="err-nombre" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo" class="form-label lang-el" data-es="Correo Electrónico" data-en="Email Address">Correo Electrónico</label>
+                        <input type="email" id="correo" name="correo" class="form-control" required aria-required="true" autocomplete="email">
+                        <span class="error-msg" id="err-correo" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje" class="form-label lang-el" data-es="Mensaje o Consulta" data-en="Message or Query">Mensaje o Consulta</label>
+                        <textarea id="mensaje" name="mensaje" class="form-control" rows="5" required aria-required="true"></textarea>
+                        <span class="error-msg" id="err-mensaje" aria-live="polite"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block lang-el" data-es="Enviar Consulta" data-en="Submit Query">Enviar Consulta</button>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página Institucional -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p class="footer-title">WASHOKU</p>
+                <p class="footer-sub lang-el" data-es="Fase 4 - Implementación de Elementos Dinámicos con JavaScript" data-en="Phase 4 - Dynamic Elements Implementation using JavaScript">Fase 4 - Implementación de Elementos Dinámicos con JavaScript</p>
+                <p class="footer-student">Estudiante: Eliana Marcela | UNAD 2026</p>
+            </div>
+            
+            <div class="footer-standards">
+                <div class="standard-badge" aria-label="Conformidad WCAG 2.1 Nivel AAA">WCAG 2.1 AAA</div>
+                <div class="standard-badge" aria-label="Interactividad con JavaScript Puro">Vanilla JS</div>
+                <div class="standard-badge" aria-label="Maquetación semántica HTML5 y CSS3">HTML5 / CSS3</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script de respaldo incrustado: Garantiza funcionamiento incluso si js/app.js no se encuentra -->
+    <script>
+        if (!window.__WASHOKU_APP_LOADED__) {
+            console.log("Cargando script de contingencia integrado para garantizar interactividad...");
+            document.addEventListener('DOMContentLoaded', function() {
+                var slider = document.getElementById('washoku-slider');
+                if (slider) {
+                    var slides = slider.querySelectorAll('.slide');
+                    var dots = slider.querySelectorAll('.dot');
+                    var prevBtns = slider.querySelectorAll('.slider-btn-prev, #slider-prev');
+                    var nextBtns = slider.querySelectorAll('.slider-btn-next, #slider-next');
+                    var idx = 0;
+                    function show(n) {
+                        idx = (n + slides.length) % slides.length;
+                        slides.forEach(function(s, i) {
+                            if (i === idx) {
+                                s.classList.add('active');
+                                s.style.display = 'grid';
+                                s.style.opacity = '1';
+                            } else {
+                                s.classList.remove('active');
+                                s.style.display = 'none';
+                                s.style.opacity = '0';
+                            }
+                        });
+                        dots.forEach(function(d, i) {
+                            d.classList.toggle('active', i === idx);
+                        });
+                    }
+                    nextBtns.forEach(function(b) { b.onclick = function(e){ e.preventDefault(); show(idx + 1); }; });
+                    prevBtns.forEach(function(b) { b.onclick = function(e){ e.preventDefault(); show(idx - 1); }; });
+                    dots.forEach(function(d) {
+                        d.onclick = function(e){
+                            e.preventDefault();
+                            var target = parseInt(d.getAttribute('data-index'), 10);
+                            if (!isNaN(target)) show(target);
+                        };
+                    });
+                    setInterval(function() { show(idx + 1); }, 4500);
+                    show(0);
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

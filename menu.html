@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Ichiju-Sansai - Washoku | UNAD</title>
+    <meta name="description" content="Catálogo y composición nutricional del menú tradicional Washoku basado en el principio Ichiju-sansai.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <div id="accessible-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    <a href="#main-content" class="skip-link lang-el" data-es="Saltar al contenido principal" data-en="Skip to main content">Saltar al contenido principal</a>
+
+    <!-- Banner Superior de Salutación Dinámica Contextual -->
+    <aside class="greeting-bar" aria-label="Saludo contextual según la hora local">
+        <div class="container greeting-content">
+            <span id="dynamic-greeting-text" class="greeting-text">Konnichiwa — Cargando saludo tradicional...</span>
+            <span id="dynamic-greeting-time" class="greeting-time">Hora local</span>
+        </div>
+    </aside>
+
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Washoku - Volver al Inicio">
+                    <img src="images/logo.png" alt="Logotipo oficial de Washoku" class="logo-img">
+                    <span class="logo-text">WASHOKU</span>
+                </a>
+            </div>
+
+            <nav class="main-navigation" role="navigation" aria-label="Menú Principal" data-aria-es="Menú Principal" data-aria-en="Main Menu">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link lang-el" data-es="Inicio" data-en="Home">Inicio</a></li>
+                    
+                    <li class="dropdown">
+                        <button type="button" class="nav-link dropdown-btn active lang-el" aria-expanded="false" aria-haspopup="true" data-es="Explorar Washoku ▾" data-en="Explore Washoku ▾">
+                            Explorar Washoku ▾
+                        </button>
+                        <ul class="dropdown-menu" aria-hidden="true">
+                            <li><a href="filosofia.html" class="dropdown-link lang-el" data-es="Filosofía y Estética Zen" data-en="Philosophy & Zen Aesthetics">Filosofía y Estética Zen</a></li>
+                            <li><a href="menu.html" class="dropdown-link active lang-el" data-es="Menú Ichiju-Sansai" data-en="Ichiju-Sansai Menu">Menú Ichiju-Sansai</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="filosofia.html" class="nav-link lang-el" data-es="Filosofía" data-en="Philosophy">Filosofía</a></li>
+                    <li><a href="menu.html" class="nav-link active" aria-current="page">Menú</a></li>
+                    <li><a href="index.html#contacto" class="nav-link lang-el" data-es="Contacto" data-en="Contact">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="lang-selector" role="region" aria-label="Selector de idioma" data-aria-es="Selector de idioma" data-aria-en="Language selector">
+                <button class="lang-btn active" id="btn-es" aria-pressed="true">ES</button>
+                <span class="lang-divider" aria-hidden="true">|</span>
+                <button class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" role="main" tabindex="-1">
+        
+        <section class="page-header-banner" aria-labelledby="menu-banner-heading">
+            <div class="container">
+                <span class="hero-subtitle lang-el" data-es="Estructura Nutricional Milenaria" data-en="Millenary Nutritional Structure">Estructura Nutricional Milenaria</span>
+                <h1 id="menu-banner-heading" class="lang-el" data-es="El Menú Tradicional Ichiju-Sansai" data-en="The Traditional Ichiju-Sansai Menu">El Menú Tradicional Ichiju-Sansai</h1>
+                <p class="page-lead lang-el" data-es="La fórmula japonesa que asegura una nutrición balanceada: una sopa vivificante y tres preparaciones que combinan mar, tierra y fermentación." data-en="The Japanese formula ensuring balanced nutrition: one revitalizing soup and three preparations combining sea, land, and natural fermentation.">
+                    La fórmula japonesa que asegura una nutrición balanceada: una sopa vivificante y tres preparaciones que combinan mar, tierra y fermentación.
+                </p>
+            </div>
+        </section>
+
+        <!-- Filtros Dinámicos de Platillos -->
+        <section class="section-overview" aria-labelledby="dishes-heading">
+            <div class="container">
+                <h2 id="dishes-heading" class="section-title text-center lang-el" data-es="Catálogo de Preparaciones con Filtro Dinámico" data-en="Dish Catalog with Dynamic Filtering">Catálogo de Preparaciones con Filtro Dinámico</h2>
+                <p class="section-desc text-center lang-el" data-es="Filtra los platillos por categoría culinaria para explorar su rol en la mesa Washoku." data-en="Filter dishes by culinary category to explore their role at the Washoku table.">
+                    Filtra los platillos por categoría culinaria para explorar su rol en la mesa Washoku.
+                </p>
+
+                <div class="menu-filters" role="group" aria-label="Filtrar platillos por categoría">
+                    <button type="button" class="filter-btn active lang-el" data-filter="all" aria-pressed="true" data-es="Todos los Platillos" data-en="All Dishes">Todos los Platillos</button>
+                    <button type="button" class="filter-btn lang-el" data-filter="shusai" aria-pressed="false" data-es="Platos Principales (Shusai)" data-en="Main Dishes (Shusai)">Platos Principales (Shusai)</button>
+                    <button type="button" class="filter-btn lang-el" data-filter="shiru" aria-pressed="false" data-es="Sopas (Shiru)" data-en="Soups (Shiru)">Sopas (Shiru)</button>
+                    <button type="button" class="filter-btn lang-el" data-filter="fukusai" aria-pressed="false" data-es="Acompañantes (Fukusai)" data-en="Side Dishes (Fukusai)">Acompañantes (Fukusai)</button>
+                </div>
+
+                <div class="grid-three-cols" id="dish-grid">
+                    
+                    <article class="card dish-card" data-category="shusai">
+                        <span class="card-tag lang-el" data-es="Plato Principal (Shusai)" data-en="Main Dish (Shusai)">Plato Principal (Shusai)</span>
+                        <h3 class="card-title lang-el" data-es="Sashimi de Temporada" data-en="Seasonal Sashimi">Sashimi de Temporada</h3>
+                        <p class="lang-el" data-es="Cortes finos de lubina, atún rojo y caballa fresca, acompañados de wasabi natural rallado y salsa de soja baja en sodio." data-en="Fine cuts of sea bass, red tuna, and fresh mackerel, served with freshly grated real wasabi and low-sodium soy sauce.">
+                            Cortes finos de lubina, atún rojo y caballa fresca, acompañados de wasabi natural rallado y salsa de soja baja en sodio.
+                        </p>
+                    </article>
+
+                    <article class="card dish-card" data-category="shiru">
+                        <span class="card-tag lang-el" data-es="Sopa Tradicional (Shiru)" data-en="Traditional Soup (Shiru)">Sopa Tradicional (Shiru)</span>
+                        <h3 class="card-title lang-el" data-es="Sopa Miso con Shiitake y Wakame" data-en="Miso Soup with Shiitake & Wakame">Sopa Miso con Shiitake y Wakame</h3>
+                        <p class="lang-el" data-es="Caldo Dashi a base de alga kombu y katsuobushi, enriquecido con pasta de miso rojo y tofu sedoso. Probiótico y digestivo." data-en="Kombu and katsuobushi Dashi broth enriched with aged red miso and silken tofu. Highly probiotic and easily digestible.">
+                            Caldo Dashi a base de alga kombu y katsuobushi, enriquecido con pasta de miso rojo y tofu sedoso. Probiótico y digestivo.
+                        </p>
+                    </article>
+
+                    <article class="card dish-card" data-category="fukusai">
+                        <span class="card-tag lang-el" data-es="Acompañante (Fukusai)" data-en="Side Dish (Fukusai)">Acompañante (Fukusai)</span>
+                        <h3 class="card-title lang-el" data-es="Ensalada Sunomono de Pepino" data-en="Sunomono Cucumber Salad">Ensalada Sunomono de Pepino</h3>
+                        <p class="lang-el" data-es="Láminas traslúcidas de pepino japonés marinadas en vinagre dulce de arroz y semillas tostadas de sésamo." data-en="Translucent Japanese cucumber ribbons lightly dressed in sweet rice vinegar and toasted sesame seeds.">
+                            Láminas traslúcidas de pepino japonés marinadas en vinagre dulce de arroz y semillas tostadas de sésamo.
+                        </p>
+                    </article>
+
+                    <article class="card dish-card" data-category="shusai">
+                        <span class="card-tag lang-el" data-es="Plato Principal (Shusai)" data-en="Main Dish (Shusai)">Plato Principal (Shusai)</span>
+                        <h3 class="card-title lang-el" data-es="Salmón Glaseado al Teriyaki Suave" data-en="Mild Teriyaki Glazed Salmon">Salmón Glaseado al Teriyaki Suave</h3>
+                        <p class="lang-el" data-es="Filete asado lentamente con una reducción artesanal de mirin, sake y jengibre fresco de montaña." data-en="Gently pan-roasted fillet brushed with artisan reduction of mirin, sake, and mountain ginger.">
+                            Filete asado lentamente con una reducción artesanal de mirin, sake y jengibre fresco de montaña.
+                        </p>
+                    </article>
+
+                    <article class="card dish-card" data-category="fukusai">
+                        <span class="card-tag lang-el" data-es="Acompañante (Fukusai)" data-en="Side Dish (Fukusai)">Acompañante (Fukusai)</span>
+                        <h3 class="card-title lang-el" data-es="Espinacas Goma-ae con Sésamo" data-en="Spinach Goma-ae with Sesame">Espinacas Goma-ae con Sésamo</h3>
+                        <p class="lang-el" data-es="Hojas tiernas blanqueadas en agua termal y aliñadas con pasta espesa de sésamo tostado y una pizca de azúcar moreno." data-en="Blanched tender spinach leaves folded in rich toasted sesame paste and a hint of raw brown sugar.">
+                            Hojas tiernas blanqueadas en agua termal y aliñadas con pasta espesa de sésamo tostado y una pizca de azúcar moreno.
+                        </p>
+                    </article>
+
+                    <article class="card dish-card" data-category="fukusai">
+                        <span class="card-tag lang-el" data-es="Acompañante (Fukusai)" data-en="Side Dish (Fukusai)">Acompañante (Fukusai)</span>
+                        <h3 class="card-title lang-el" data-es="Encurtidos Tsukemono de Nabo Daikon" data-en="Tsukemono Pickled Daikon">Encurtidos Tsukemono de Nabo Daikon</h3>
+                        <p class="lang-el" data-es="Raíz crujiente fermentada en salvado de arroz (nukazuke) para limpiar el paladar entre bocados." data-en="Crisp Daikon root fermented in seasoned rice bran (nukazuke) to cleanse the palate between courses.">
+                            Raíz crujiente fermentada en salvado de arroz (nukazuke) para limpiar el paladar entre bocados.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p class="footer-title">WASHOKU</p>
+                <p class="footer-sub lang-el" data-es="Fase 4 - Implementación de Elementos Dinámicos con JavaScript" data-en="Phase 4 - Dynamic Elements Implementation using JavaScript">Fase 4 - Implementación de Elementos Dinámicos con JavaScript</p>
+                <p class="footer-student">Estudiante: Eliana Marcela | UNAD 2026</p>
+            </div>
+            
+            <div class="footer-standards">
+                <div class="standard-badge" aria-label="Conformidad WCAG 2.1 Nivel AAA">WCAG 2.1 AAA</div>
+                <div class="standard-badge" aria-label="Interactividad con JavaScript Puro">Vanilla JS</div>
+                <div class="standard-badge" aria-label="Maquetación semántica HTML5 y CSS3">HTML5 / CSS3</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

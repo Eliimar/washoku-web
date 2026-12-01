@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filosofía y Estética Zen - Washoku | UNAD</title>
+    <meta name="description" content="Fundamentos estéticos y filosóficos del Washoku: Fukinsei, Ma, Kanso y el ciclo de las estaciones (Shun).">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <div id="accessible-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    <a href="#main-content" class="skip-link lang-el" data-es="Saltar al contenido principal" data-en="Skip to main content">Saltar al contenido principal</a>
+
+    <!-- Banner Superior de Salutación Dinámica Contextual -->
+    <aside class="greeting-bar" aria-label="Saludo contextual según la hora local">
+        <div class="container greeting-content">
+            <span id="dynamic-greeting-text" class="greeting-text">Konnichiwa — Cargando saludo tradicional...</span>
+            <span id="dynamic-greeting-time" class="greeting-time">Hora local</span>
+        </div>
+    </aside>
+
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Washoku - Volver al Inicio">
+                    <img src="images/logo.png" alt="Logotipo oficial de Washoku" class="logo-img">
+                    <span class="logo-text">WASHOKU</span>
+                </a>
+            </div>
+
+            <nav class="main-navigation" role="navigation" aria-label="Menú Principal" data-aria-es="Menú Principal" data-aria-en="Main Menu">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link lang-el" data-es="Inicio" data-en="Home">Inicio</a></li>
+                    
+                    <li class="dropdown">
+                        <button type="button" class="nav-link dropdown-btn active lang-el" aria-expanded="false" aria-haspopup="true" data-es="Explorar Washoku ▾" data-en="Explore Washoku ▾">
+                            Explorar Washoku ▾
+                        </button>
+                        <ul class="dropdown-menu" aria-hidden="true">
+                            <li><a href="filosofia.html" class="dropdown-link active lang-el" data-es="Filosofía y Estética Zen" data-en="Philosophy & Zen Aesthetics">Filosofía y Estética Zen</a></li>
+                            <li><a href="menu.html" class="dropdown-link lang-el" data-es="Menú Ichiju-Sansai" data-en="Ichiju-Sansai Menu">Menú Ichiju-Sansai</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="filosofia.html" class="nav-link active" aria-current="page">Filosofía</a></li>
+                    <li><a href="menu.html" class="nav-link lang-el" data-es="Menú" data-en="Menu">Menú</a></li>
+                    <li><a href="index.html#contacto" class="nav-link lang-el" data-es="Contacto" data-en="Contact">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="lang-selector" role="region" aria-label="Selector de idioma" data-aria-es="Selector de idioma" data-aria-en="Language selector">
+                <button class="lang-btn active" id="btn-es" aria-pressed="true">ES</button>
+                <span class="lang-divider" aria-hidden="true">|</span>
+                <button class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" role="main" tabindex="-1">
+        
+        <section class="page-header-banner" aria-labelledby="banner-heading">
+            <div class="container">
+                <span class="hero-subtitle lang-el" data-es="Fundamentación Teórica y Espiritual" data-en="Theoretical & Spiritual Foundations">Fundamentación Teórica y Espiritual</span>
+                <h1 id="banner-heading" class="lang-el" data-es="Estética Zen y Filosofía de la Naturaleza" data-en="Zen Aesthetics & Philosophy of Nature">Estética Zen y Filosofía de la Naturaleza</h1>
+                <p class="page-lead lang-el" data-es="El Washoku trasciende la nutrición básica para convertirse en un acto de comunión armónica con los ciclos estacionales, la asimetría orgánica y la contemplación consciente del espacio." data-en="Washoku transcends mere nourishment to become an act of harmonious communion with seasonal cycles, organic asymmetry, and mindful spatial contemplation.">
+                    El Washoku trasciende la nutrición básica para convertirse en un acto de comunión armónica con los ciclos estacionales, la asimetría orgánica y la contemplación consciente del espacio.
+                </p>
+            </div>
+        </section>
+
+        <!-- Pestañas de Estaciones WAI-ARIA -->
+        <section class="section-overview" aria-labelledby="seasons-tab-heading">
+            <div class="container">
+                <h2 id="seasons-tab-heading" class="section-title text-center lang-el" data-es="Ciclos Estacionales (Shun) en Pestañas Interactivas" data-en="Seasonal Cycles (Shun) in Interactive Tabs">Ciclos Estacionales (Shun) en Pestañas Interactivas</h2>
+                <p class="section-desc text-center lang-el" data-es="Haz clic o navega con las flechas de teclado para conocer los ingredientes característicos de cada estación." data-en="Click or use keyboard arrow keys to discover representative ingredients for each season.">
+                    Haz clic o navega con las flechas de teclado para conocer los ingredientes característicos de cada estación.
+                </p>
+
+                <div class="season-tabs-container">
+                    <div class="season-tablist" role="tablist" id="season-tablist" aria-label="Estaciones del año japonesas">
+                        <button type="button" class="season-tab active" role="tab" id="tab-spring" aria-selected="true" aria-controls="panel-spring" tabindex="0">Primavera (Haru - 春)</button>
+                        <button type="button" class="season-tab" role="tab" id="tab-summer" aria-selected="false" aria-controls="panel-summer" tabindex="-1">Verano (Natsu - 夏)</button>
+                        <button type="button" class="season-tab" role="tab" id="tab-autumn" aria-selected="false" aria-controls="panel-autumn" tabindex="-1">Otoño (Aki - 秋)</button>
+                        <button type="button" class="season-tab" role="tab" id="tab-winter" aria-selected="false" aria-controls="panel-winter" tabindex="-1">Invierno (Fuyu - 冬)</button>
+                    </div>
+
+                    <div class="season-tabpanel" role="tabpanel" id="panel-spring" aria-labelledby="tab-spring">
+                        <article class="card">
+                            <span class="card-tag lang-el" data-es="Renacimiento y Amargor Suave" data-en="Rebirth & Subtle Bitterness">Renacimiento y Amargor Suave</span>
+                            <h3 class="card-title lang-el" data-es="Primavera (Haru - 春): El Despertar de la Tierra" data-en="Spring (Haru - 春): Earth's Awakening">Primavera (Haru - 春): El Despertar de la Tierra</h3>
+                            <p class="lang-el" data-es="La cocina de primavera celebra brotes tiernos de bambú (Takenoko), hojas de sansho y pescados grasos que migran tras el deshielo. El ligero amargor limpia el organismo tras el frío invernal." data-en="Spring cuisine honors tender bamboo shoots (Takenoko), sansho leaves, and fatty fish migrating after thawing. Subtle bitterness gently purifies the body following winter cold.">
+                                La cocina de primavera celebra brotes tiernos de bambú (Takenoko), hojas de sansho y pescados grasos que migran tras el deshielo. El ligero amargor limpia el organismo tras el frío invernal.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="season-tabpanel is-hidden" role="tabpanel" id="panel-summer" aria-labelledby="tab-summer" hidden style="display: none;">
+                        <article class="card">
+                            <span class="card-tag lang-el" data-es="Frescura y Vitalidad Térmica" data-en="Cooling Vitality">Frescura y Vitalidad Térmica</span>
+                            <h3 class="card-title lang-el" data-es="Verano (Natsu - 夏): Hidratación y Contraste" data-en="Summer (Natsu - 夏): Hydration & Contrast">Verano (Natsu - 夏): Hidratación y Contraste</h3>
+                            <p class="lang-el" data-es="Fideos fríos servidos sobre hielo de bambú, pepinos encurtidos con vinagre de arroz y berenjenas a la brasa que reponen electrolitos y disipan el sofoco estival." data-en="Chilled noodles served over bamboo ice, lightly pickled cucumbers with rice vinegar, and grilled eggplants that restore electrolytes and dissipate summer heat.">
+                                Fideos fríos servidos sobre hielo de bambú, pepinos encurtidos con vinagre de arroz y berenjenas a la brasa que reponen electrolitos y disipan el sofoco estival.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="season-tabpanel is-hidden" role="tabpanel" id="panel-autumn" aria-labelledby="tab-autumn" hidden style="display: none;">
+                        <article class="card">
+                            <span class="card-tag lang-el" data-es="Cosecha y Riqueza Umami" data-en="Harvest & Umami Richness">Cosecha y Riqueza Umami</span>
+                            <h3 class="card-title lang-el" data-es="Otoño (Aki - 秋): La Abundancia del Suelo" data-en="Autumn (Aki - 秋): Earth's Bounty">Otoño (Aki - 秋): La Abundancia del Suelo</h3>
+                            <p class="lang-el" data-es="Momento culinario cúspide: setas aromáticas Matsutake, arroz recién cosechado (Shinmai), castañas asadas y salmón cargado de omega-3." data-en="The culinary pinnacle: aromatic Matsutake mushrooms, freshly harvested rice (Shinmai), roasted chestnuts, and rich salmon loaded with omega-3 fatty acids.">
+                                Momento culinario cúspide: setas aromáticas Matsutake, arroz recién cosechado (Shinmai), castañas asadas y salmón cargado de omega-3.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="season-tabpanel is-hidden" role="tabpanel" id="panel-winter" aria-labelledby="tab-winter" hidden style="display: none;">
+                        <article class="card">
+                            <span class="card-tag lang-el" data-es="Calidez y Conservación Fermentada" data-en="Warmth & Fermented Preservation">Calidez y Conservación Fermentada</span>
+                            <h3 class="card-title lang-el" data-es="Invierno (Fuyu - 冬): Sosiego y Reconfort" data-en="Winter (Fuyu - 冬): Quiet Comfort">Invierno (Fuyu - 冬): Sosiego y Reconfort</h3>
+                            <p class="lang-el" data-es="Guisos humeantes en cazuelas de barro (Nabemono), raíces tuberosas como el Daikon hervidas a fuego lento en caldo Dashi y miso envejecido que nutre y abriga." data-en="Steaming hot-pot stews (Nabemono), dense root vegetables like Daikon simmered slowly in rich Dashi, and aged miso providing warmth and vitality.">
+                                Guisos humeantes en cazuelas de barro (Nabemono), raíces tuberosas como el Daikon hervidas a fuego lento en caldo Dashi y miso envejecido que nutre y abriga.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p class="footer-title">WASHOKU</p>
+                <p class="footer-sub lang-el" data-es="Fase 4 - Implementación de Elementos Dinámicos con JavaScript" data-en="Phase 4 - Dynamic Elements Implementation using JavaScript">Fase 4 - Implementación de Elementos Dinámicos con JavaScript</p>
+                <p class="footer-student">Estudiante: Eliana Marcela | UNAD 2026</p>
+            </div>
+            
+            <div class="footer-standards">
+                <div class="standard-badge" aria-label="Conformidad WCAG 2.1 Nivel AAA">WCAG 2.1 AAA</div>
+                <div class="standard-badge" aria-label="Interactividad con JavaScript Puro">Vanilla JS</div>
+                <div class="standard-badge" aria-label="Maquetación semántica HTML5 y CSS3">HTML5 / CSS3</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
